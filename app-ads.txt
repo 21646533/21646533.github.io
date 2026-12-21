@@ -1,0 +1,5 @@
+# Google AdMob Authorized Digital Sellers (app-ads.txt)
+# HƯỚNG DẪN CHO ANH TÚ:
+# 1. Vào Google AdMob -> Cài đặt tài khoản (Account Settings) -> Copy mã Publisher ID (dạng pub-1234567890123456).
+# 2. Thay chữ pub-0000000000000000 ở dòng dưới bằng mã thật của anh, rồi đẩy thư mục legal-and-ads-website này lên GitHub Pages / tên miền gốc.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
